@@ -1,1 +1,1 @@
-Welcome to the IXD-Studio wiki!
+IxD-Studio
