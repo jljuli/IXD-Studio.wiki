@@ -16,7 +16,7 @@ When presenting information that is similar to what people know, use a comparati
 
 Example: Zola map （Expository Advance Organizer）
 
-
+![](file:///C:/Users/Jin%20Li/Desktop/IxD/W3%20Reading%20Review/Zola.jpg)
 
 
 
