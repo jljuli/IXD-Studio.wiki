@@ -16,8 +16,13 @@ When presenting information that is similar to what people know, use a comparati
 
 Example: Zola map （Expository Advance Organizer）
 
-![](file:///C:/Users/Jin%20Li/Desktop/IxD/W3%20Reading%20Review/Zola.jpg)
 
+### 2.Operant Conditioning
 
+Definition:
+A technique used to modify behavior by reinforcing desired behaviors, and ignoring or punishing undesired behaviors. There are three basic operant conditioning techniques, positive reinforcement, negative reinforcement, and punishment：
 
+1）Positive reinforcement: increase the probability of a behavior by associating the behavior with a positive condition.
+
+For example: 1) Increase Level in Duolingo (positive feedback after user reach a certain level), encourage the users to involve more; 2) Increase score when winning a game
 
