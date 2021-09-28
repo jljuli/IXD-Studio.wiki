@@ -39,6 +39,7 @@ For example:  voices or tones for error messages (https://design.zeta.in/designi
 For example:  
 1)Touching a poison mushroom in a video game reduces the score  (Q:Should it be negative reinforcement?)
 2)Punishment function in machine learning algorithm (training a machine)
+3)Yang Yongxin is a highly controversial Chinese clinical psychiatrist who advocated and practiced electroconvulsive therapy (ECT) without anesthesia or muscle relaxants as a cure for alleged Internet addiction in adolescents.
 
 ### 3.Shaping
 
