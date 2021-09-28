@@ -15,7 +15,7 @@ Use advance organizers in learning situations that begin with an introduction an
 When presenting information that is similar to what people know, use a comparative advance organizer.
 
 Example: Zola map （Expository Advance Organizer）
-
+![Zola](https://user-images.githubusercontent.com/70787235/135003145-3c76ebab-17df-4e53-9ebe-0c9ce7fdd66d.jpg)
 
 ### 2.Operant Conditioning
 
@@ -26,6 +26,7 @@ A technique used to modify behavior by reinforcing desired behaviors, and ignori
 
 For example: 
 1)Increase Level in Duolingo (positive feedback after user reach a certain level), encourage the users to involve more; 
+![Duolingo](https://user-images.githubusercontent.com/70787235/135003177-da1e3939-96ea-4d84-9ddd-2d75f9d4b84b.PNG)
 2)Increase score when winning a game.
 
 2. Negative reinforcement: increases the probability of a behavior by associating the behavior with the removal or negative condition.
