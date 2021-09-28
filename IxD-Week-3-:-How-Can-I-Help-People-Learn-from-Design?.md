@@ -25,8 +25,8 @@ A technique used to modify behavior by reinforcing desired behaviors, and ignori
 1. Positive reinforcement: increase the probability of a behavior by associating the behavior with a positive condition.
 
 For example: 
-1) Increase Level in Duolingo (positive feedback after user reach a certain level), encourage the users to involve more; 
-2) Increase score when winning a game.
+1)Increase Level in Duolingo (positive feedback after user reach a certain level), encourage the users to involve more; 
+2)Increase score when winning a game.
 
 2. Negative reinforcement: increases the probability of a behavior by associating the behavior with the removal or negative condition.
 
@@ -35,8 +35,8 @@ For example:  voices or tones for error messages (https://design.zeta.in/designi
 3. Punishment: decreases the probability of a behavior by associating the behavior with a negative condition (Should be reserved for rapidly extinguishing a behavior, or it should not be used at all)
 
 For example:  
-1) Touching a poison mushroom in a video game reduces the score  (Q:Should it be negative reinforcement?)
-2) Punishment function in machine learning algorithm (training a machine)
+1)Touching a poison mushroom in a video game reduces the score  (Q:Should it be negative reinforcement?)
+2)Punishment function in machine learning algorithm (training a machine)
 
 ### 3.Shaping
 
@@ -44,8 +44,8 @@ A technique used to teach a desired behavior by reinforcing increasingly accurat
 Shaping is a strategy whereby complex behaviors are broken down into smaller, simpler, sub behaviors and then taught one by one.
 
 For example:
-1) To teach a mouse to press a lever, the mouse is first reinforced to move close to the lever; then reinforced only when it makes contact with the lever, and eventually only it presses the lever;
-2) Tutorials in games.
+1)To teach a mouse to press a lever, the mouse is first reinforced to move close to the lever; then reinforced only when it makes contact with the lever, and eventually only it presses the lever;
+2)Tutorials in games.
 
 
 
