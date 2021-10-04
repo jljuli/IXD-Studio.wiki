@@ -14,7 +14,7 @@ An instructional technique that helps people understand new information in terms
 Use advance organizers in learning situations that begin with an introduction and present information in a linear sequence.
 When presenting information that is similar to what people know, use a comparative advance organizer.
 
-Example: Zola map （Expository Advance Organizer）
+E.g.: Zola map （Expository Advance Organizer）
 ![Zola](https://user-images.githubusercontent.com/70787235/135003145-3c76ebab-17df-4e53-9ebe-0c9ce7fdd66d.jpg)
 
 ### 2.Operant Conditioning
@@ -36,7 +36,7 @@ For example:  voices or tones for error messages (https://design.zeta.in/designi
 
 3. Punishment: decreases the probability of a behavior by associating the behavior with a negative condition (Should be reserved for rapidly extinguishing a behavior, or it should not be used at all)
 
-e.g.:  
+E.g.:  
 1)Touching a poison mushroom in a video game reduces the score  (Q:Should it be negative reinforcement?)
 2)Punishment function in machine learning algorithm (training a machine)
 
@@ -45,7 +45,7 @@ e.g.:
 A technique used to teach a desired behavior by reinforcing increasingly accurate approximations of the behavior.
 Shaping is a strategy whereby complex behaviors are broken down into smaller, simpler, sub behaviors and then taught one by one.
 
-For example:
+E.g.:
 1)To teach a mouse to press a lever, the mouse is first reinforced to move close to the lever; then reinforced only when it makes contact with the lever, and eventually only it presses the lever;
 2)Tutorials in games.
 
